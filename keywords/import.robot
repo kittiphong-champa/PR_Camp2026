@@ -12,7 +12,6 @@ Resource    ${CURDIR}/../keywords/pages/monline_home_page.robot
 Resource    ${CURDIR}/../keywords/pages/gourmet_home_page.robot
 
 # Features
-Resource    ${CURDIR}/../keywords/features/monline_home_feature.robot
 Resource    ${CURDIR}/../keywords/features/gourmet_home_feature.robot
 
 # Locator
